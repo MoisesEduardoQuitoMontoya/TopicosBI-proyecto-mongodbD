@@ -1,0 +1,98 @@
+{
+  "editores": [
+    {
+      "_id": "editor_001",
+      "pais": "Argentina",
+      "nombre": "Sudamericana"
+    },
+    {
+      "_id": "editor_002",
+      "pais": "Estados Unidos",
+      "nombre": "Ballantine Books"
+    },
+    {
+      "_id": "editor_003",
+      "pais": "España",
+      "nombre": "Alfaguara"
+    },
+    {
+      "_id": "editor_004",
+      "pais": "España",
+      "nombre": "Minotauro"
+    }
+  ],
+  "libros": [
+    {
+      "editor_id": "editor_001",
+      "_id": "muestra_001",
+      "autor": "Gabriel García Márquez",
+      "categorias": [
+        "novela",
+        "realismo mágico"
+      ],
+      "stock": 4,
+      "anio": 1967,
+      "titulo": "Cien años de soledad"
+    },
+    {
+      "editor_id": "editor_002",
+      "_id": "muestra_002",
+      "autor": "Ray Bradbury",
+      "categorias": [
+        "ciencia ficción",
+        "distopía"
+      ],
+      "stock": 3,
+      "anio": 1953,
+      "titulo": "Fahrenheit 451"
+    },
+    {
+      "editor_id": "editor_003",
+      "_id": "muestra_003",
+      "autor": "Mario Vargas Llosa",
+      "categorias": [
+        "novela",
+        "literatura"
+      ],
+      "stock": 5,
+      "anio": 1963,
+      "titulo": "La ciudad y los perros"
+    },
+    {
+      "editor_id": "editor_004",
+      "_id": "muestra_004",
+      "autor": "Frank Herbert",
+      "categorias": [
+        "ciencia ficción",
+        "aventura"
+      ],
+      "stock": 2,
+      "anio": 1965,
+      "titulo": "Dune"
+    },
+    {
+      "editor_id": "editor_003",
+      "_id": "muestra_005",
+      "autor": "Gabriel García Márquez",
+      "categorias": [
+        "novela",
+        "romance"
+      ],
+      "stock": 4,
+      "anio": 1985,
+      "titulo": "El amor en los tiempos del cólera"
+    },
+    {
+      "editor_id": "editor_004",
+      "_id": "muestra_006",
+      "autor": "J. R. R. Tolkien",
+      "categorias": [
+        "fantasía",
+        "aventura"
+      ],
+      "stock": 6,
+      "anio": 1937,
+      "titulo": "El hobbit"
+    }
+  ]
+}
